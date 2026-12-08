@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7faf8">
+  <meta name="description" content="தமிழ்க்கூடம் — தமிழ் மொழியை விளையாட்டுடன் கற்போம்.">
+  <title>தமிழ்க்கூடம் | தமிழ் கற்போம்</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="topbar-brand" id="top-home-logo" href="#home" aria-label="தமிழ்க்கூடம் முகப்புக்குச் செல்"><img src="logo.png" alt="தமிழ்க்கூடம்"></a>
+      <div class="topbar-actions">
+        <button class="icon-button" id="sound-toggle" type="button" aria-label="ஒலியை அணைக்க" title="ஒலி">🔊</button>
+        <button class="icon-button help-button" id="help-button" type="button" aria-label="உதவி" title="உதவி">?</button>
+      </div>
+    </header>
+
+    <main id="home" class="screen home-screen" aria-label="தமிழ் கற்றல்">
+      <section class="home-center" aria-labelledby="home-title">
+        <a class="hero-logo-link" id="center-home-logo" href="#home" aria-label="தமிழ்க்கூடம் முகப்புக்குச் செல்"><img class="hero-logo" src="logo.png" alt="தமிழ்க்கூடம்"></a>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> விளையாட்டுடன் கற்போம்</p>
+        <h1 id="home-title">எதைப் பயில விரும்புகிறீர்கள்?</h1>
+        <div class="skill-grid" role="group" aria-label="கற்றல் பகுதியைத் தேர்ந்தெடுக்கவும்">
+          <button class="skill-card" data-skill="letters" type="button"><span class="skill-icon letter-icon">அ</span><span>எழுத்து</span></button>
+          <button class="skill-card" data-skill="words" type="button"><span class="skill-icon">🧩</span><span>வார்த்தை</span></button>
+          <button class="skill-card" data-skill="sentences" type="button"><span class="skill-icon">💬</span><span>வாக்கியம்</span></button>
+          <button class="skill-card" data-skill="reading" type="button"><span class="skill-icon">📖</span><span>வாசிப்பு</span></button>
+          <button class="skill-card" data-skill="comprehension" type="button"><span class="skill-icon">💡</span><span>புரிதல்</span></button>
+        </div>
+      </section>
+      <section id="activity-picker" class="activity-picker hidden" aria-labelledby="picker-title">
+        <div class="picker-heading">
+          <button class="back-button picker-back" id="back-categories" type="button"><span aria-hidden="true">←</span> பகுதிகள்</button>
+          <div><p class="eyebrow">ஒரு செயல்பாட்டைத் தேர்ந்தெடுக்கவும்</p><h1 id="picker-title">எழுத்து செயல்பாடுகள்</h1></div>
+          <span aria-hidden="true"></span>
+        </div>
+        <div id="activity-options" class="activity-options" role="group" aria-label="செயல்பாடுகள்"></div>
+      </section>
+    </main>
+
+    <main id="lesson-screen" class="screen lesson-screen hidden" aria-labelledby="lesson-title">
+      <div class="lesson-toolbar">
+        <button class="back-button" id="back-to-picker" type="button"><span aria-hidden="true">←</span> செயல்பாடுகள்</button>
+        <h1 id="lesson-title">எழுத்து</h1>
+        <button class="sound-control" id="lesson-sound" type="button" aria-label="ஒலியை இயக்கு">🔊</button>
+      </div>
+      <section id="lesson-stage" class="lesson-stage" aria-live="polite"></section>
+    </main>
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+</html>
